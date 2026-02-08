@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sagar Net-Manager | Pro</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body { background: #0d1117; color: #c9d1d9; font-family: 'Segoe UI', sans-serif; display: flex; justify-content: center; padding: 40px; }
+        .manager-card { width: 400px; background: #161b22; border: 1px solid #30363d; border-radius: 15px; padding: 20px; }
+        .header { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #30363d; padding-bottom: 15px; margin-bottom: 20px; }
+        .wifi-item { display: flex; align-items: center; justify-content: space-between; background: #21262d; padding: 15px; border-radius: 10px; margin-bottom: 10px; border: 1px solid transparent; transition: 0.3s; }
+        .wifi-item:hover { border-color: #58a6ff; }
+        .wifi-info { display: flex; align-items: center; gap: 15px; }
+        .wifi-name { font-weight: 600; font-size: 14px; }
+        .lock-status { color: #8b949e; font-size: 12px; }
+        .btn-view { background: transparent; border: 1px solid #58a6ff; color: #58a6ff; padding: 5px 10px; border-radius: 5px; cursor: pointer; font-size: 12px; }
+        .btn-view:hover { background: #58a6ff; color: #fff; }
+        .alert { background: rgba(255, 126, 54, 0.1); border-left: 4px solid #ff7e36; padding: 10px; font-size: 11px; margin-top: 20px; color: #ffa657; }
+    </style>
+</head>
+<body>
+
+<div class="manager-card">
+    <div class="header">
+        <h3><i class="fa-solid fa-wifi"></i> Nearby Networks</h3>
+        <span style="font-size: 10px; color: #2ecc71;"><i class="fa-solid fa-circle"></i> Scanning...</span>
+    </div>
+
+    <div class="wifi-item">
+        <div class="wifi-info">
+            <i class="fa-solid fa-signal" style="color: #2ecc71;"></i>
+            <div>
+                <div class="wifi-name">Sagar_Home_5G</div>
+                <div class="lock-status">Security: WPA3 (Active)</div>
+            </div>
+        </div>
+        <button class="btn-view" onclick="alert('Access Denied: Encrypted System')">VIEW</button>
+    </div>
+
+    <div class="wifi-item">
+        <div class="wifi-info">
+            <i class="fa-solid fa-signal" style="color: #f1c40f;"></i>
+            <div>
+                <div class="wifi-name">TP-Link_Guest</div>
+                <div class="lock-status">Security: WPA2</div>
+            </div>
+        </div>
+        <button class="btn-view" onclick="alert('Security protocols are too strong to bypass.')">VIEW</button>
+    </div>
+
+    <div class="alert">
+        <i class="fa-solid fa-triangle-exclamation"></i> 
+        <strong>Security Note:</strong> Passwords are stored in the OS Keychain and cannot be accessed via web protocols for user safety.
+    </div>
+</div>
+
+</body>
+</html>
